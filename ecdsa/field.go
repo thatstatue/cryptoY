@@ -23,4 +23,4 @@ func modInv(a, p *big.Int) *big.Int {
 	return new(big.Int).ModInverse(a, p)
 } // multiplicative inverse
 //func modNeg(a, p *big.Int) *big.Int
-//func modSqrt(a, p *big.Int) (*big.Int, bool) // optional
+//func modSqrt(a, p *big.Int) (*big.Int, bool)
